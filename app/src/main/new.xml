@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:layout_margin="8dp" app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="8dp">
+
+        <ImageView android:id="@+id/iv_cart_image" android:layout_width="80dp"
+            android:layout_height="80dp" android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+            tools:src="@tools:sample/avatars" />
+
+        <TextView android:id="@+id/tv_cart_food_name" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_marginStart="16dp"
+            android:textSize="18sp" android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/iv_delete"
+            app:layout_constraintStart_toEndOf="@id/iv_cart_image"
+            app:layout_constraintTop_toTopOf="@id/iv_cart_image" tools:text="Nama Makanan" />
+
+        <TextView android:id="@+id/tv_cart_price" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:textSize="16sp" app:layout_constraintStart_toStartOf="@id/tv_cart_food_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_cart_food_name" tools:text="Rp 25.000" />
+
+        <!-- Quantity Controls -->
+        <ImageView android:id="@+id/iv_decrease" android:layout_width="24dp"
+            android:layout_height="24dp" android:layout_marginTop="8dp"
+            android:src="@drawable/ic_remove"
+            app:layout_constraintStart_toStartOf="@id/tv_cart_price"
+            app:layout_constraintTop_toBottomOf="@id/tv_cart_price"
+            android:contentDescription="Kurangi jumlah" />
+
+        <TextView android:id="@+id/tv_cart_quantity" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp" android:text="1" android:textSize="18sp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_decrease"
+            app:layout_constraintStart_toEndOf="@id/iv_decrease"
+            app:layout_constraintTop_toTopOf="@id/iv_decrease" />
+
+        <ImageView android:id="@+id/iv_increase" android:layout_width="24dp"
+            android:layout_height="24dp" android:src="@drawable/ic_add"
+            app:layout_constraintBottom_toBottomOf="@id/iv_decrease"
+            app:layout_constraintStart_toEndOf="@id/tv_cart_quantity"
+            app:layout_constraintTop_toTopOf="@id/iv_decrease"
+            android:contentDescription="Tambah jumlah" />
+
+        <!-- Delete Button -->
+        <ImageView android:id="@+id/iv_delete" android:layout_width="24dp"
+            android:layout_height="24dp" android:layout_marginEnd="8dp"
+            android:src="@drawable/ic_delete" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_cart_food_name"
+            android:contentDescription="Hapus item" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

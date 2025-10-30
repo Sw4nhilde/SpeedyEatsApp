@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primaryColor">#6A0E49</color> <color name="primaryDarkColor">#4A0A33</color>
+    <color name="backgroundColor">#F5F5F5</color> <color name="cardLightBg">#FCE8F4</color> <color name="cardDarkBg">#323232</color> <color name="textColorPrimary">#1F2937</color> <color name="textColorSecondary">#6B7280</color> <color name="textColorOnDark">#FFFFFF</color> <color name="buttonTextColor">#FFFFFF</color>
+</resources>
